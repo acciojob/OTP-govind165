@@ -1,4 +1,6 @@
+
 //your JS code here. If required.
+
 const codes = document.querySelectorAll(".code");
 
 codes[0].focus();
@@ -27,8 +29,6 @@ codes.forEach((code, index) => {
             if (code.value === "" && index > 0) {
                 codes[index - 1].value = "";
                 codes[index - 1].focus();
-            } else {
-                code.value = "";
             }
 
         }
